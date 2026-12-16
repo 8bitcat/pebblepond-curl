@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "title": "Dela med App Store-länken, Fler spel",
-  "zip": "app-paket/pebblepond-1.0.2.zip",
-  "sha256": "2305c858fe206b9e497bdebc7d19ad4dd6a51e283f13203add2b9deadb50b769"
+  "version": "1.0.3",
+  "title": "Ljudet spelas nu på iPhone",
+  "zip": "app-paket/pebblepond-1.0.3.zip",
+  "sha256": "3c5ef115dd3be121a0afd749e8dd73c5421497c73b67d6c49900647c20b454f4"
 }
