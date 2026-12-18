@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "title": "Ljudet spelas nu på iPhone",
-  "zip": "app-paket/pebblepond-1.0.3.zip",
-  "sha256": "3c5ef115dd3be121a0afd749e8dd73c5421497c73b67d6c49900647c20b454f4"
+  "version": "1.1.1",
+  "title": "Tydligare första match, snabbspola motståndaren, priset i resultatet",
+  "zip": "app-paket/pebblepond-1.1.1.zip",
+  "sha256": "f4baf7db4b667a388798f0d46ce1b5988a641e2f23152fef5cc88738233dcc94"
 }
