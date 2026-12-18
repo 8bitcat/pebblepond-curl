@@ -1,6 +1,6 @@
 {
-  "version": "1.1.3",
-  "title": "Veckans topplista bland kompisarna",
-  "zip": "app-paket/pebblepond-1.1.3.zip",
-  "sha256": "17ff7a3bec93913a231c98e46953591dc1fa223dcb0d4ff8d8a98a52e7822493"
+  "version": "1.1.4",
+  "title": "Spela mot en kompis tur för tur",
+  "zip": "app-paket/pebblepond-1.1.4.zip",
+  "sha256": "9fe5fcb50508be7c8c961a15f2868b51dc335ab653486d3d884e20ccc141785e"
 }
