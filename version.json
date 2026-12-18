@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "title": "Tydligare första match, snabbspola motståndaren, priset i resultatet",
-  "zip": "app-paket/pebblepond-1.1.1.zip",
-  "sha256": "f4baf7db4b667a388798f0d46ce1b5988a641e2f23152fef5cc88738233dcc94"
+  "version": "1.1.2",
+  "title": "Kistan öppnas, laget firar, krockar och svepspår syns",
+  "zip": "app-paket/pebblepond-1.1.2.zip",
+  "sha256": "62cac9317a4d58a8e48d4f075f04c595f84f0b4e33d0b255e9ef6139e6aaa408"
 }
